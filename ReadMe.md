@@ -2,7 +2,7 @@
 
 > Student Name: **Rodney Russell**
 
-![Website Screenshot](./docs/images/screenshot.png)
+![Website Screenshot](./public/finished-preview.png)
 
 In this assignment, you will demonstrate your ability to
 
